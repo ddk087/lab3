@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>presentation_lab3</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="язык-разметки-markdown">Язык разметки Markdown</h1>
+<h2 id="лабораторная-работа-3">Лабораторная работа №3</h2>
+<p><strong>Студент:</strong> Костюк Дмитрий Иванович<br />
+<strong>Группа:</strong> НБИбд-02-25<br />
+<strong>Логин:</strong> dikostyuk<br />
+<strong>Дата:</strong> 05 марта 2026 г.</p>
+<hr />
+<h2 id="цель-работы">Цель работы</h2>
+<p>Научиться оформлять отчёты с помощью легковесного языка разметки
+Markdown.</p>
+<hr />
+<h2 id="задачи">Задачи</h2>
+<ol type="1">
+<li>Изучить базовые элементы Markdown</li>
+<li>Создать отчет по предыдущей лабораторной работе в формате
+Markdown</li>
+<li>Научиться конвертировать Markdown в PDF и DOCX</li>
+<li>Создать Makefile для автоматизации конвертации</li>
+<li>Подготовить архив с материалами</li>
+</ol>
+<hr />
+<h2 id="что-такое-markdown">Что такое Markdown?</h2>
+<p><strong>Markdown</strong> — легковесный язык разметки, созданный
+для:</p>
+<ul>
+<li>Простого и быстрого оформления текста</li>
+<li>Читаемости исходного кода</li>
+<li>Легкой конвертации в другие форматы (HTML, PDF, DOCX)</li>
+</ul>
+<p>Используется для: - Документации (README.md на GitHub) - Отчетов и
+статей - Презентаций - Блогов и заметок</p>
+<hr />
+<h2 id="основные-элементы-markdown">Основные элементы Markdown</h2>
+<h3 id="заголовки">Заголовки</h3>
+<p>```markdown # Заголовок 1 уровня ## Заголовок 2 уровня ### Заголовок
+3 уровня #### Заголовок 4 уровня Форматирование текста</p>
+<p>markdown <strong>полужирный текст</strong> <em>курсивный текст</em>
+<strong><em>полужирный и курсивный</em></strong> Списки</p>
+<p>Маркированный список</p>
+<p>markdown - Элемент 1 - Элемент 2 - Вложенный А - Вложенный Б -
+Элемент 3 Нумерованный список</p>
+<p>markdown 1. Первый пункт 2. Второй пункт 1. Подпункт 2.1 2. Подпункт
+2.2 3. Третий пункт Цитаты и ссылки</p>
+<p>Цитаты</p>
+<p>markdown &gt; Это цитата. &gt; Она может занимать несколько строк.
+Ссылки</p>
+<p>markdown <a href="https://example.com">текст ссылки</a> <a
+href="document.md">ссылка на файл</a> Изображения</p>
+<p>markdown <img src="images/screenshot.png" alt="Подпись к рисунку" />
+Код и индексы</p>
+<p>Встроенный код</p>
+<p>markdown <code>однострочный код</code> Блоки кода</p>
+<p>markdown ```язык многострочный блок кода text</p>
+<h3 id="индексы">Индексы</h3>
+<p>```markdown H<sub>2</sub>O (вода) 2<sup>10</sup> = 1024
+Математические формулы</p>
+<p>Внутритекстовые</p>
+<p>markdown <span
+class="math inline">sin<sup>2</sup>(<em>x</em>) + cos<sup>2</sup>(<em>x</em>) = 1</span>
+Выключные</p>
+<p>markdown <span
+class="math display">sin<sup>2</sup>(<em>x</em>) + cos<sup>2</sup>(<em>x</em>) = 1</span>
+{#eq:formula1} Смотри формулу (<span class="citation"
+data-cites="eq:formula1">[-@eq:formula1]</span>). Таблицы</p>
+<p>markdown | Команда | Описание | |———|———-| | <code>git init</code> |
+Создание репозитория | | <code>git add</code> | Добавление в индекс | |
+<code>git commit</code> | Фиксация изменений | Результат:</p>
+<p>Команда Описание git init Создание репозитория git add Добавление в
+индекс git commit Фиксация изменений Создание отчета по лабе №2</p>
+<p>Был создан отчет по лабораторной работе №2 “Системы контроля версий
+Git” в формате Markdown.</p>
+<p>Структура отчета:</p>
+<p>Титульный лист Цель работы Выполнение работы (с командами и
+скриншотами) Выводы Ответы на контрольные вопросы Пример оформления
+команд</p>
+<p>markdown <strong>Настройка git:</strong> ```bash git config –global
+user.name “Dmitriy Kostyuk” git config –global user.email
+“dikostyuk@example.com” text</p>
+<p><strong>Результат:</strong></p>
+<p><strong>Настройка git:</strong> ```bash git config –global user.name
+“Dmitriy Kostyuk” git config –global user.email “dikostyuk@example.com”
+Вставка скриншотов</p>
+<p>markdown <em>Скриншот 1: Создание SSH-ключей</em> Скриншоты
+сохраняются в папке images/ и вставляются в отчет</p>
+<p>Makefile для автоматизации</p>
+<p>makefile # Makefile для конвертации Markdown в PDF и DOCX</p>
+<p>FILES = $(patsubst %.md, %.docx, $(wildcard <em>.md)) FILES +=
+$(patsubst %.md, %.pdf, $(wildcard </em>.md))</p>
+<p>FILTER = –filter pandoc-crossref</p>
+<p>%.docx: %.md pandoc “$&lt;” <span class="math inline">$(FILTER) -o
+"$</span>@”</p>
+<p>%.pdf: %.md pandoc “$&lt;” <span class="math inline">$(FILTER) -o
+"$</span>@” –pdf-engine=pdflatex</p>
+<p>all: $(FILES) <span class="citation" data-cites="echo">@echo</span>
+“Сконвертированы файлы: $(FILES)”</p>
+<p>clean: rm -f <em>.docx </em>.pdf *~ Использование Makefile</p>
+<p>bash # Конвертировать все .md файлы make all</p>
+<h1 id="удалить-сгенерированные-файлы">Удалить сгенерированные
+файлы</h1>
+<p>make clean Преимущества:</p>
+<p>Автоматизация процесса Единая команда для всех файлов Легко расширять
+под новые форматы Конвертация в PDF и DOCX</p>
+<p>Вручную через Pandoc</p>
+<p>bash # PDF pandoc report_lab2.md -o report_lab2.pdf
+–pdf-engine=pdflatex</p>
+<h1 id="docx">DOCX</h1>
+<p>pandoc report_lab2.md -o report_lab2.docx Через Makefile</p>
+<p>bash cd ~/Desktop/lab3 make all Результаты конвертации</p>
+<p>Формат Имя файла Назначение Markdown report_lab2.md Исходник PDF
+report_lab2.pdf Для печати DOCX report_lab2.docx Для редактирования Все
+файлы созданы и проверены</p>
+<p>Проверка PDF</p>
+<p>Что проверялось:</p>
+<p>Заголовки разных уровней Списки (маркированные и нумерованные)
+Таблицы Блоки кода Изображения Результат: все элементы отображаются
+корректно</p>
+<p>Проверка DOCX</p>
+<p>Что проверялось:</p>
+<p>Соответствие исходному Markdown Форматирование текста Списки и
+таблицы Вставка изображений Результат: полное соответствие оригиналу</p>
+<p>Создание архива</p>
+<p>bash tar -czf lab3_materials.tar.gz<br />
+report_lab2.md<br />
+report_lab2.pdf<br />
+report_lab2.docx<br />
+Makefile<br />
+images/ Состав архива:</p>
+<p>Исходный отчет (.md) PDF-версия Word-версия Makefile Папка со
+скриншотами Структура отчета по ГОСТ</p>
+<p>Обязательные элементы:</p>
+<p>Титульный лист ✓ Введение (цель работы) ✓ Основная часть (ход работы)
+✓ Заключение (выводы) ✓ Рекомендуемые элементы:</p>
+<p>Приложения (скриншоты) ✓ Примеры оформления</p>
+<p>Таблица команд Git</p>
+<p>markdown | Команда | Описание | |———|———-| | <code>git init</code> |
+Создание репозитория | | <code>git add</code> | Добавление в индекс | |
+<code>git commit</code> | Фиксация изменений | Математические
+формулы</p>
+<p>markdown Интеграл: <span
+class="math inline">∫<sub><em>a</em></sub><sup><em>b</em></sup><em>f</em>(<em>x</em>)<em>d</em><em>x</em></span>
+Сумма: <span class="math inline">$\sum_{i=1}^n i =
+\frac{n(n+1)}{2}$</span> Преимущества Markdown</p>
+<p>✅ Простой и понятный синтаксис ✅ Читаемый в исходном виде ✅ Легко
+конвертируется в другие форматы ✅ Поддерживается GitHub и многими
+платформами ✅ Идеален для документации ✅ Не требует специальных
+редакторов</p>
+<p>Результаты работы</p>
+<p>Изучены базовые элементы Markdown Создан отчет по лабе №2 в Markdown
+Создан Makefile для автоматизации Выполнена конвертация в PDF и DOCX
+Создан архив с материалами Проверено качество конвертации Выводы</p>
+<p>В ходе работы освоены:</p>
+<p>Основы языка разметки Markdown Оформление заголовков, списков, таблиц
+Вставка изображений и кода Работа с математическими формулами
+Конвертация Markdown в PDF и DOCX Автоматизация с помощью Makefile
+Полученные навыки будут использоваться при подготовке всех дальнейших
+отчетов и документации.</p>
+<p>Вопросы?</p>
+</body>
+</html>
